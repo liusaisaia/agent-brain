@@ -13,3 +13,4 @@
 | Skill source | `skills/skills-bundle.tar.gz` | synced, 573 portable files |
 | Host bootstrap | `bootstrap/install.sh` | ready |
 | Runtime startup contract | `adapters/STARTUP.md` | ready; host runtime path still needs one-time configuration |
+| Personal AI memory | `facts/`, `decisions/`, `handoffs/`, `validation/` | initialized |
