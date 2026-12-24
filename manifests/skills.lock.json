@@ -1,10 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T12:55:35.306320+00:00",
+  "generated_at": "2026-12-24T13:04:24.303646+00:00",
   "source": "~/.agents/skills",
-  "skill_file_count": 604,
-  "archive": "skills-bundle.tar.gz",
-  "archive_sha256": "9b4fe108deab7e2f38ace3eb92f48d87a41a3f994ee0da254cf6038c1e44635b",
+  "skill_file_count": 573,
+  "archive": "skills/skills-bundle.tar.gz",
+  "archive_sha256": "e9981f3e38aa759c6e87ebf1c5eb57c21bbc2668f5500c2b539fc51e0cdefc1d",
+  "excluded": [
+    "symlinked host skills",
+    "nested .git metadata",
+    ".DS_Store",
+    "*.bak-*"
+  ],
   "skills": [
     "skills"
   ]
