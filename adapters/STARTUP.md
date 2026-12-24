@@ -20,6 +20,7 @@ Then make the local agent runtime read these files before its first task:
 
 ## Runtime adapters
 
+- **Codex CLI/Desktop**: Codex keeps its managed Skills in `~/.codex`; this Agent Brain is connected through the global `~/.codex/AGENTS.md` pointer. Read the relevant local `SKILL.md` directly when the task needs one.
 - **MOSS / ChatGPT Dot**: built-in and cloud Skills remain managed by ChatGPT. This repository supplies the portable user-agent Skills and brain documents; it does not replace ChatGPT's managed catalog.
 - **Orca**: configure its Skills search path to `~/.agents/skills`, then read `ONBOARDING.md` at session start. Keep Orca browser profiles and credentials local.
 - **Pi**: configure Pi's Skills path to `~/.agents/skills`; keep Pi MCP login state and project worktrees local.
