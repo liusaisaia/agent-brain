@@ -13,3 +13,7 @@
 2. 不写聊天流水账、猜测或未核实结论。
 3. 复杂任务必须写 handoffs/<task-id>.md。
 4. 遇到冲突停下，引用冲突条目，交给主 Agent 或用户裁决。
+
+## Portable host setup
+
+For a new computer, run `bootstrap/install.sh`, then read `policies/shared-behavior.md`, `policies/agent-ownership.md`, and `adapters/STARTUP.md`. The repository is the canonical portable source; credentials, browser sessions, connector logins, worktrees, caches, and absolute host paths stay local.
