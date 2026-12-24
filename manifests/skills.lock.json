@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-24T12:55:35.306320+00:00",
+  "source": "~/.agents/skills",
+  "skill_file_count": 604,
+  "archive": "skills-bundle.tar.gz",
+  "archive_sha256": "9b4fe108deab7e2f38ace3eb92f48d87a41a3f994ee0da254cf6038c1e44635b",
+  "skills": [
+    "skills"
+  ]
+}
