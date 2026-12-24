@@ -38,3 +38,14 @@ sha256sum skills/skills-bundle.tar.gz
 ```
 
 If a runtime cannot configure a Skills search path, it can still use the repository by reading the relevant `SKILL.md` directly, but it is not considered fully integrated until the host runtime points at `~/.agents/skills`.
+
+## Updating the Brain safely
+
+After changing portable rules, profile, handoffs, validation, or the bundle:
+
+```bash
+./bootstrap/doctor.sh
+./bootstrap/sync-brain.sh "Describe the change"
+```
+
+The sync script rebases first, stages only portable Brain paths, blocks obvious credentials, warns on absolute paths, commits, and pushes. It does not run in the background and it stops on conflicts.
