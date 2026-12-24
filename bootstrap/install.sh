@@ -17,4 +17,18 @@ trap 'rm -rf "$tmpdir"' EXIT
 tar -xzf "$BUNDLE" -C "$tmpdir"
 cp -R "$tmpdir/skills/." "$TARGET/"
 printf 'installed skills into %s\n' "$TARGET"
+# ZCode uses a local skills directory; link portable packages when ZCode is installed.
+ZCODE_TARGET="${ZCODE_SKILLS_HOME:-$HOME/.zcode/skills}"
+if [[ -d "$(dirname "$ZCODE_TARGET")" ]]; then
+  mkdir -p "$ZCODE_TARGET"
+  for skill_dir in "$TARGET"/*; do
+    [[ -d "$skill_dir" ]] || continue
+    name="$(basename "$skill_dir")"
+    case "$name" in jt-effort-estimator|web-debug|tabbit|ego-browser) continue;; esac
+    link="$ZCODE_TARGET/$name"
+    [[ -e "$link" || -L "$link" ]] && continue
+    ln -s "$skill_dir" "$link"
+  done
+  printf 'linked portable Skills into %s\n' "$ZCODE_TARGET"
+fi
 printf 'credentials, browser sessions, connector logins, and host paths are intentionally not synced.\n'
